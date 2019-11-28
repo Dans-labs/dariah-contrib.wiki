@@ -1,0 +1,1 @@
+Unlike the Services, Activities have no general assessment criteria that are applicable to all subtypes. Instead, each subtype has specific assessment criteria and/or extra metadata fields. The type specific metadata and criteria are listed on page 31-37 of [De Leeuw et al. 2017](https://hal.archives-ouvertes.fr/hal-01628733v2/document).
