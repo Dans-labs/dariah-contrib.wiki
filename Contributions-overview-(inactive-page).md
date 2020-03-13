@@ -1,5 +1,5 @@
 The overview over all contributions is
-[here])https://dariah-beta.dans.knaw.nl/data/contrib/filter).
+[here](https://contrib.dariah.eu/contrib/list)
 
 It is a big list with faceted browsing, meaning that you can specify
 criteria to filter the list.

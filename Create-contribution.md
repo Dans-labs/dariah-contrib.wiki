@@ -3,7 +3,7 @@ you have to be logged in, and you have to have sufficient permissions for the co
 
 # Towards the contribution data
 The best way to start is to go to 
-[My Items](https://dariah-beta.dans.knaw.nl/data/contrib/mylist)
+[My contributions](https://contrib.dariah.eu/contrib/list?action=my)
 under contributions.
 
 All contributions that you have created are listed here.

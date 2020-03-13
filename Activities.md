@@ -1,4 +1,7 @@
-The table below gives an overview of the different subtypes. A comprehensive overview of the datamodel is given in the DARIAH Integrated Service Reference Architecture, available as Annex 1 to [De Leeuw et al. 2017](https://hal.archives-ouvertes.fr/hal-01628733v2/document).
+The table below gives an overview of the different subtypes. A comprehensive
+overview of the datamodel is given in the DARIAH Integrated Service Reference
+Architecture, available as Annex 1 to [De Leeuw et al.
+2017](https://hal.archives-ouvertes.fr/hal-01628733v2/document).
 
 ***
 

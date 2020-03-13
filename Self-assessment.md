@@ -3,7 +3,7 @@ you have to be logged in, and you have to have sufficient permissions for the co
 
 # Towards your assessment
 The best way to start is to go to 
-[My Items](https://dariah-beta.dans.knaw.nl/data/contrib/mylist)
+[My contributions](https://contrib.dariah.eu/contrib/list?action=my)
 under contributions, select your contribution, open it,
 and press the plus button next to the assessments, below.
 
