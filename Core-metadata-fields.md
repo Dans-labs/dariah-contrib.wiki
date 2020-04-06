@@ -3,7 +3,7 @@ For each contribution that is submitted via the [Contribution Tool](https://cont
 
 ***
 
-field name | description | data type 
+Field name | Description | Value type 
 --- | --- | ---
 Title | Title of the contribution. | string 
 Year | Year in which the contribution was submitted. | [year](https://contrib.dariah.eu/year/list) 
