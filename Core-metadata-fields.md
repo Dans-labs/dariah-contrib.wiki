@@ -3,9 +3,9 @@ For each contribution that is submitted via the [Contribution Tool](https://cont
 
 ***
 
-Field name | Description | Value type 
+Field name | Description | Value type
 --- | --- | ---
-Title | Title of the contribution. | string 
+Title | Title of the contribution. | text (string) 
 Year | Year in which the contribution was submitted. | [year](https://contrib.dariah.eu/year/list) 
 Country | Country that submits the contribution. It is not (yet) possible to enter multiple countries. If a contributions is an international collaboration, please enter the country that administers the project. Alternatively, each country could submit a sub-part of the collaborative project as a separate contribution. | [country](https://contrib.dariah.eu/country/list) 
 VCC | [Virtual Competency Centre](https://www.dariah.eu/about/organisation-and-governance/) whose competence corresponds to the contribution. The value in this field is used by the CIO to assign reviewers with the adequate expertise to review this particular contribution. If the contribution concerns the time invested in a Working Group (e.g. by Working Group Chairs), choose 'Working Group'. If the contribution concerns DARIAH Coordination in general (e.g. the work of VCC Chairs, participation in one of the central bodies, etc.), choose 'Coordination'. | [vcc](https://contrib.dariah.eu/vcc/list) 
