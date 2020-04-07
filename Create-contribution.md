@@ -1,4 +1,4 @@
-In order to create a contribution (as well as to edit/delete),
+In order to create a contribution (as well as to edit/delete it),
 you have to be logged in, and you have to have sufficient permissions for that particular contribution.
 
 # Towards the contribution data
