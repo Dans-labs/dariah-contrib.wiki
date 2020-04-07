@@ -1,5 +1,5 @@
-In order to edit a contribution (as well as to create/delete),
-you have to be logged in, and you have to have sufficient permissions for the contribution in question.
+In order to create a contribution (as well as to edit/delete),
+you have to be logged in, and you have to have sufficient permissions for that particular contribution.
 
 # Towards the contribution data
 The best way to start is to go to 
