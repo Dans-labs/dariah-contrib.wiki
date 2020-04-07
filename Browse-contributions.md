@@ -1,4 +1,4 @@
-The overview over all contributions is
+An overview of all contributions submitted since 2017 is available
 [here](https://contrib.dariah.eu/contrib/list).
 
 It is a big list with faceted browsing, meaning that you can specify
