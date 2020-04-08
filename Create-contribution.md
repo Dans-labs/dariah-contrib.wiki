@@ -1,5 +1,4 @@
-In order to create a contribution (as well as to edit/delete it),
-you have to be logged in, and you have to have sufficient permissions for that particular contribution. If you go to 'My contributions' and click on 'New contribution', a new record opens with all the [core metadata](https://github.com/Dans-labs/dariah-contrib/wiki/Core-metadata-fields), as shown in the screenshot below.
+In order to create a contribution, you have to be logged in, and in order to edit or delete a contribution, you have to have sufficient permissions for that particular contribution. If you go to 'My contributions' and click on 'New contribution', a new record opens with all the [core metadata](https://github.com/Dans-labs/dariah-contrib/wiki/Core-metadata-fields), as shown in the screenshot below.
 
 [wiki_startcontribution_03]
 
