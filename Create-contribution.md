@@ -3,23 +3,11 @@ you have to be logged in, and you have to have sufficient permissions for that p
 
 [wiki_startcontribution_03]
 
+Once the record has been created, it appears in the list under 'My contributions'. To open it again, click on the arrow next to the title. Each field can be edited now, by clicking on the pencil icon. The editable field is closed again after clicking on the return icon. If you wish to delete the entire record, use the trash button in the upper right corner of the record.
 
+[wiki_editcontribution_04]
 
-If you have multiple contributions open, you can close them all by using the double up-angle.
-
-If you have opened your contribution, you see it in read-only view:
-
-![i](Shots/Contrib-Edit2.png)
-
-In this view you see
-* a pencil button: this will open an edit form for the whole contribution;
-* a trash button: this will delete your contribution
-
-Note that links in descriptive fields are clickable.
-
-Note also that values from a limited value set are also clickable.
-You will be taken to the list of all possible values.
-Just play around a little, and use the back button of your browser to return.
+Note that links in descriptive fields are clickable. Note also that values from a limited value set are also clickable and lead to the list of all possible values.
 
 Below the field you see a list of assessments for this contribution.
 
