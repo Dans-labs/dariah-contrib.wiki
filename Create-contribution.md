@@ -1,22 +1,9 @@
 In order to create a contribution (as well as to edit/delete it),
-you have to be logged in, and you have to have sufficient permissions for that particular contribution. If you go to 'My contributions' and click on 'New contribution', a new record opens with all the [core metadata](https://github.com/Dans-labs/dariah-contrib/wiki/Core-metadata-fields).
+you have to be logged in, and you have to have sufficient permissions for that particular contribution. If you go to 'My contributions' and click on 'New contribution', a new record opens with all the [core metadata](https://github.com/Dans-labs/dariah-contrib/wiki/Core-metadata-fields), as shown in the screenshot below.
 
 [wiki_startcontribution_03]
 
 
-
-# Towards the contribution data
-The best way to start is to go to 
-[My contributions](https://contrib.dariah.eu/contrib/list?action=my)
-under contributions.
-
-All contributions that you have created are listed here.
-
-![i](Shots/Contrib-Edit1.png)
-
-Use the plus sign to create a new contribution.
-
-Use the down-angle to open an existing contribution.
 
 If you have multiple contributions open, you can close them all by using the double up-angle.
 
