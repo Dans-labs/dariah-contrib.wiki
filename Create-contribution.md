@@ -1,5 +1,9 @@
 In order to create a contribution (as well as to edit/delete it),
-you have to be logged in, and you have to have sufficient permissions for that particular contribution.
+you have to be logged in, and you have to have sufficient permissions for that particular contribution. If you go to 'My contributions' and click on 'New contribution', a new record opens with all the core metadata.
+
+[wiki_startcontribution_03]
+
+
 
 # Towards the contribution data
 The best way to start is to go to 
