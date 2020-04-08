@@ -3,7 +3,7 @@ you have to be logged in, and you have to have sufficient permissions for that p
 
 [wiki_startcontribution_03]
 
-Once the record has been created, it appears in the list under 'My contributions'. To open it again, click on the arrow next to the title. Each field can be edited now, by clicking on the pencil icon. The editable field is closed again after clicking on the return icon. If you wish to delete the entire record, use the trash button in the upper right corner of the record.
+Once the record has been created, it appears in the list under 'My contributions'. To open it again, click on the arrow next to the title. Each field can be edited now, by clicking on the pencil icon. The editable field is closed again after clicking on the return icon. All changes are now saved automatically. If you wish to delete the entire record, use the trash button in the upper right corner of the record.
 
 [wiki_editcontribution_04]
 
