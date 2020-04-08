@@ -1,14 +1,7 @@
-In order to write a self-assessment for a contribution,
-you have to be logged in, and you have to have sufficient permissions for the contribution in question.
+In order to add a self-assessment to a contribution, you have to be logged in, and you have to have sufficient permissions for the contribution in question, e.g. as the creator of the contribution or as an editor.
 
-# Towards your assessment
-The best way to start is to go to 
-[My contributions](https://contrib.dariah.eu/contrib/list?action=my)
-under contributions, select your contribution, open it,
-and press the plus button next to the assessments, below.
+If you have created the contribution yourself, it is accessible in the list under 'My contributions'. If you have been added as an editor to a contribution, you will need to look-up the contribution from the list under 'All contributions'.
 
-However, if you want to assess a contribution that has not been written by you, but for which you have rights,
-you have to look it up under all contributions first.
 
 ![i](Shots/Assessment-Entry1.png)
 
