@@ -8,26 +8,7 @@ The self-assessment form consists of three boxes. In the upper one, a summary of
 
 For every criterion you are asked to provide two pieces of information: 
 1. **score**:
-   your rating of how well your contribution complies with this criterion.
+   Your rating of how well your contribution complies with this criterion.
    The values to choose from are dependent on the criterion (see [De Leeuw et al. 2017](https://hal.archives-ouvertes.fr/hal-01628733v2/document)).
 2. **evidence**:
-   A reason, a document, or any accessible piece of information that proves or indicates the validity of your score
-   assignment. 
-
-Your assessment will get a total score computed as the average of all individual scores.
-In this computation, all scores with `non-applicable` will not be counted.
-So if there are 14 criteria, and you have twice `non-applicable`, your total score will be the
-average of the 12 remaining scores.
-
-### Initial view 
-Your first view on the criteria entry forms will a long sequence of red-framed boxes,
-one for each criterion.
-They are all in edit mode, so you can fill them out right away.
-
-### After data entry
-![i](Shots/Assessment-Entry3.png)
-
-As soon as you have entered a score and a piece of evidence for a criterion,
-the red frame will change into green, and they will be shown in a more compact read-only mode.
-
-Your evidence will remain in view, unless you choose to collapse it. 
+   A document, or any accessible piece of information that demonstrates the validity of the assigned score. 
