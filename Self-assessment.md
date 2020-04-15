@@ -12,3 +12,7 @@ For every criterion you are asked to provide two pieces of information:
    The values to choose from are dependent on the criterion (see [De Leeuw et al. 2017](https://hal.archives-ouvertes.fr/hal-01628733v2/document)).
 2. **evidence**:
    A document, or any accessible piece of information that demonstrates the validity of the assigned score. 
+
+[wiki_createselfassessment_05]
+
+Once all criteria have been assigned a score and a piece of evidence, the button 'Submit self-assessment' appears. If the button does not appear at once, please check whether all information has been provided and then refresh the status by clicking on the refresh symbol above the text 'Assessment incomplete'.
