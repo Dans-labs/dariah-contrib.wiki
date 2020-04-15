@@ -9,7 +9,7 @@ The self-assessment form consists of three boxes. In the upper one, a summary of
 For every criterion you are asked to provide two pieces of information: 
 1. **score**:
    your rating of how well your contribution complies with this criterion.
-   The values to choose from are dependent on the criterion.
+   The values to choose from are dependent on the criterion (see [De Leeuw et al. 2017](https://hal.archives-ouvertes.fr/hal-01628733v2/document)).
 2. **evidence**:
    A reason, a document, or any accessible piece of information that proves or indicates the validity of your score
    assignment. 
