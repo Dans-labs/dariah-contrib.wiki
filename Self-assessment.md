@@ -4,18 +4,7 @@ If you have created the contribution yourself, it is accessible in the list unde
 
 To add a self assessment, open the contribution by clicking on the black arrow left of the contribution's title, and select 'Start a self-assessment for this contribution', which is found below the box with all the core metadata. 
 
-The self-assessment form consists of three boxes. In the upper one, a summary of the contribution's core metadata is given. The box in the middle contains the assessment criteria for this specific type of contribution. The criteria for the services are listed on the page [Assessment criteria services](https://github.com/Dans-labs/dariah-contrib/wiki/Assessment-criteria-'Services'). The criteria for activities vary per subtype and can be found in are described in detail on the page (see this page for an overview of the different types). 
-
-
-## Criteria part
-The system has fetched a number of criteria against which you have to assess your contribution.
-The choice of criteria is dictated by the *type* of your contribution, according to a schema that has been
-defined by the DARIAH board.
-This schema can change over the years, and contribution types may get obsolete.
-See also below, in section [Legacy Types](#legacy-types). 
-
-But once your assessment is reviewed and completed, the current criteria will be consolidated into the assessment.
-Later changes in the criteria will have no effect on your contribution.
+The self-assessment form consists of three boxes. In the upper one, a summary of the contribution's core metadata is given and the bottom one calculates the score of the assessment. The box in the middle contains the actual assessment criteria for this specific type of contribution. The criteria for the services are listed on the page [Assessment criteria services](https://github.com/Dans-labs/dariah-contrib/wiki/Assessment-criteria-'Services'). The criteria for activities vary per subtype and can be found on page 31-37 of [De Leeuw et al. 2017](https://hal.archives-ouvertes.fr/hal-01628733v2/document).
 
 Every criterion asks for two pieces of information from your part: 
 1. **score**:
