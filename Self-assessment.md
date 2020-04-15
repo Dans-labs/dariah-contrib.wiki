@@ -6,11 +6,10 @@ To add a self assessment, open the contribution by clicking on the black arrow l
 
 The self-assessment form consists of three boxes. In the upper one, a summary of the contribution's core metadata is given and the bottom one calculates the score of the assessment. The box in the middle contains the actual assessment criteria for this specific type of contribution. The criteria for the services are listed on the page [Assessment criteria services](https://github.com/Dans-labs/dariah-contrib/wiki/Assessment-criteria-'Services'). The criteria for activities vary per subtype and can be found on page 31-37 of [De Leeuw et al. 2017](https://hal.archives-ouvertes.fr/hal-01628733v2/document).
 
-Every criterion asks for two pieces of information from your part: 
+For every criterion you are asked to provide two pieces of information: 
 1. **score**:
    your rating of how well your contribution complies with this criterion.
    The values to choose from are dependent on the criterion.
-   Sometimes there is a value `non-applicable`.
 2. **evidence**:
    A reason, a document, or any accessible piece of information that proves or indicates the validity of your score
    assignment. 
