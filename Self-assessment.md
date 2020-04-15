@@ -2,6 +2,8 @@ In order to add a self-assessment to a contribution, you have to be logged in, a
 
 If you have created the contribution yourself, it is accessible in the list under 'My contributions'. If you have been added as an editor to a contribution, you will need to look-up the contribution from the list under 'All contributions'.
 
+To add a self assessment, open the contribution by clicking on the black arrow left of the contribution's title, and select 'Start a self-assessment for this contribution', which is found below the box with all the core metadata. 
+
 
 ![i](Shots/Assessment-Entry1.png)
 
