@@ -4,7 +4,7 @@ If you have created the contribution yourself, it is accessible in the list unde
 
 To add a self assessment, open the contribution by clicking on the black arrow left of the contribution's title, and select 'Start a self-assessment for this contribution', which is found below the box with all the core metadata. 
 
-The self-assessment form consists of three boxes. In the upper one, a summary of the contribution's core metadata is given. The box in the middle contains the assessment criteria for this specific type of contribution. The criteria for the services are described in detail on the page [Assessment criteria services](https://github.com/Dans-labs/dariah-contrib/wiki/Assessment-criteria-'Services') and the criteria for activities are described in detail on the page (see this page for an overview of the different types). 
+The self-assessment form consists of three boxes. In the upper one, a summary of the contribution's core metadata is given. The box in the middle contains the assessment criteria for this specific type of contribution. The criteria for the services are listed on the page [Assessment criteria services](https://github.com/Dans-labs/dariah-contrib/wiki/Assessment-criteria-'Services'). The criteria for activities vary per subtype and can be found in are described in detail on the page (see this page for an overview of the different types). 
 
 
 ## Criteria part
