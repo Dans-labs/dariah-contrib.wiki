@@ -13,6 +13,6 @@ To open the editing fields, click on the black arrow left of the criterion that 
 2. **evidence**:
    A document, or any accessible piece of information that demonstrates the validity of the assigned score. 
 
-![wiki_createselfassessment_05](Shots/iki_createselfassessment_05.png)
+![wiki_createselfassessment_05](Shots/wiki_createselfassessment_05.png)
 
 Once all criteria have been assigned a score and a piece of evidence, the button 'Submit self-assessment' appears. If the button does not appear at once, please check whether all information has been provided and then refresh the status by clicking on the refresh symbol above the text 'Assessment incomplete'.
