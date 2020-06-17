@@ -11,7 +11,7 @@
 * [Browse contributions](Browse-contributions)
 * [Create contribution](Create-Contribution)
 * [Create self-assessment](self-assessment)
-* [Review procedure](Review procedure)
+* [Review procedure](https://github.com/Dans-labs/dariah-contrib/wiki/Review-procedure)
 
 ### Contributions
 * [Core metadata fields](Core-metadata-fields)
